@@ -27,8 +27,9 @@ dependencies {
     // To change the versions see the gradle.properties file
     minecraft("com.mojang:minecraft:${providers.gradleProperty("minecraft_version").get()}")
     implementation("net.fabricmc:fabric-loader:${providers.gradleProperty("loader_version").get()}")
-    implementation("ca.spottedleaf.leafpile:common:1.2.4")
-    implementation("ca.spottedleaf.leafpile:converter:1.2.4")
+    implementation(platform("ca.spottedleaf.leafpile:bom:1.3.3"))
+    implementation("ca.spottedleaf.leafpile:common")
+    implementation("ca.spottedleaf.leafpile:converter")
 }
 
 tasks.processResources {
